@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mobil Depo ve Stok Takip</title>
+  <meta name="description" content="Depo personeli ve depo sorumlusu için mobil stok takip uygulaması">
+  <meta name="theme-color" content="#235D92">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Depo Stok">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="ust" class="ust" hidden></header>
+  <main id="ekran" class="ekran" aria-live="polite">
+    <div class="yukleniyor"><span class="donen"></span>Yükleniyor…</div>
+  </main>
+  <div id="bildirim" class="bildirim" role="status" hidden></div>
+  <div id="baglanti-seridi" class="baglanti-seridi" hidden>İnternet bağlantısı yok</div>
+  <script src="js/config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

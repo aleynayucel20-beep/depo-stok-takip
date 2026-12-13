@@ -1,0 +1,17 @@
+{
+  "name": "Mobil Depo ve Stok Takip",
+  "short_name": "Depo Stok",
+  "description": "Depo personeli ve depo sorumlusu için mobil stok takip uygulaması",
+  "lang": "tr",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F5F8",
+  "theme_color": "#235D92",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
