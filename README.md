@@ -4,7 +4,7 @@ CENG 409 Sistem Analizi ve Tasarımı dönem projesi. Üretim işletmesi depolar
 
 | | |
 |---|---|
-| **Canlı adres** | `https://________.vercel.app` *(Vercel'e yükledikten sonra yazın)* |
+| **Canlı adres** | `https://depo-stok-takip-two.vercel.app` *(Vercel'e yükledikten sonra yazın)* |
 | **Geliştirme yolu** | A — AI destekli web uygulaması (Supabase + GitHub + Vercel) |
 | **Arayüz** | HTML, CSS, JavaScript (çerçeve ve derleme adımı yok) |
 | **Veritabanı** | Supabase (PostgreSQL) — iş kuralları veritabanı fonksiyonlarında, Row Level Security açık |
